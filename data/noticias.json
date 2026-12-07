@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T18:57:24.910Z",
+  "generado": "2026-12-07T03:52:41.484Z",
   "total": 24,
   "fuentes": [
     {
@@ -41,6 +41,15 @@
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/12/Blick-von-der-Strase-aus-1-300x225.jpg"
+    },
+    {
+      "titulo": "Solidaridad sin fronteras: Clubes de Leones de Argentina, Chile y Mercedes se unen para ayudar a la Escuela Nº 104",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RGFZSjVwQWVPaVl2Nm1mR1FDMWQyeTZCZklWVHg4RGN3eXA4MFg3SklucHJ0eldsY25wSnVoY1J1c01wV2dYX21PZ0tVcEpqZDlic1FTcXZHdw?oc=5",
+      "fecha": "2026-11-12T01:49:35.000Z",
+      "fuente": "AGESOR",
+      "tipo": "prensa",
+      "imagen": ""
     },
     {
       "titulo": "“Como centro, no recibimos ni un peso”: Club de Leones de Magallanes reacciona a dichos de Kast durante la Teletón",
@@ -196,20 +205,11 @@
       "imagen": ""
     },
     {
-      "titulo": "75 años del Leonismo en Uruguay /Una historia de servicio que trascendió fronteras.",
+      "titulo": "75 años del Leonismo en Uruguay: una historia de servicio que trascendió fronteras",
       "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdWFUb0ZpNUVPX0xiQll1aTNrNzlKbmRoSGNodEM2Z29EZnhiZlBLeW80ajZfWTM0TVVxVTZmRFFMWmxETVkyb1hoY2J4V08wa2Jpb3NybDdOZlhqZ0lZMkFCR3ZEZDlxUDdMXzVCU2pWYWEtdkZNbHZvY2l0WTlDQ3Z6bGtWMmNGQU1xMlNxUkhkRUFhMnRKRWtjcmxzVkdLZFFvdUF1dm5IN0JXWGVmeTN4alNBbTZMY0tRd1FNS3RsVmxzUVJGLXJB?oc=5",
-      "fecha": "2026-04-06T07:00:00.000Z",
-      "fuente": "laprensa.com.uy",
-      "tipo": "prensa",
-      "imagen": ""
-    },
-    {
-      "titulo": "Conoce la labor de los Clubes de Leones y lo que trae la próxima convención nacional",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTJ6OVN3YXlOTWtWc2JmZTFMbEcxbEZSRXdBejAySTBkRUFPLTQwNkxzeDBlNTFSUWRndFE1cVVvNXpvZWJ6UzdqYVc5M2ljaTVoOWlneDBGSnBiM3g1X05KY1NCbkJhbDNwLVNzTFVBbS1CT3FKckk1Tl9pLXZGYXZvVXVsbEs1Mm5Ram5FY2FzSlVLWjZrS1czWHNPT1FfbGE2NGtFV2ZSdndoSFB6cDFaUWtLSUJHWHJBV254bkxDSzhnTWpxYnRGLVROdmU1MnVRNFg5QQ?oc=5",
-      "fecha": "2025-05-09T07:00:00.000Z",
-      "fuente": "Canal 9 Bío Bío Televisión",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQenh4TmRIVnZJdHZuTHVETUI2VC0xdFhDTTZEU2xnbDBOUWdxQUg4bC1WUU4zTVBQV2lTd05oNS1TWk5XWFBJZVVGMGtzSGlTZDdvcmlDS0xWX1ZOLUFNbTh5SlE3aGptYnFqMXJabEF5UTdSMGlWMUg0b1ZSaUpkOFJuYzdiY3NvTFRRQjZoUnQxeW5wdi1FbFFLSHF1eXg3SG1vckJMVFdWdC1ZUk03SWNR?oc=5",
+      "fecha": "2026-04-03T07:00:00.000Z",
+      "fuente": "Radio Libertadores",
       "tipo": "prensa",
       "imagen": ""
     },
@@ -223,20 +223,20 @@
       "imagen": ""
     },
     {
-      "titulo": "Club De Leones Internacional apoyó con insumos de primera necesidad a familias afectadas por recientes incendios en Pitrufquén",
+      "titulo": "Sede Puerto Montt: Centro Clínico y Comunitario de la UACh recibió a gobernador distrital del Leonismo",
       "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVk9BQUdoUU16SG9McWNMRlR0X0JNb0RtTEhlV05CVHVjaDNfZ29oUjBSbmw5aUgtbHpUaHFuRlFQTi03ZGRiT0wxMXpYQVIwdXpzWXE4bVlTSXNiV1dWSElCMUxBdjJ3dWdkbTktYlhSc0xwNDBXZXI2UmRyMlktXzgtMU5yeHgxajdfYi1JSGI1SjZ2ekhwTk9yVWVMSnBqZGZvUF9ZS25CaXMxaGQ0VVp4WElxQ09zRkFXdFBHUzJHcHZuY0xpbVMycFR0aEJ6MURLOE1PekJBTkRHd2NKZ1pwVjZLSk1W0gHoAUFVX3lxTE5WT0FBR2hRTXpIb0xxY0xGVHRfQk1vRG1MSGVXTkJUdWNoM19nb2hSMFJubDlpSC1selRocW5GUVBOLTdkZGJPTDExelhBUjB1enNZcThtWVNJc2JXV1ZISUIxTEF2Mnd1Z2RtOS1iWFJzTHA0MFdlcjZSZHIyWS1fOC0xTnJ4eDFqN19iLUlIYjVKNnZ6SHBOT3JVZUxKcGpkZm9QX1lLbkJpczFoZDRVWnhYSXFDT3NGQVd0UEdTMkdwdm5jTGltUzJwVHRoQnoxREs4TU96QkFOREd3Y0pnWnBWNktKTVY?oc=5",
-      "fecha": "2025-03-28T07:00:00.000Z",
-      "fuente": "NDS - Noticias del Sur",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUTZITmpjY1FTME9XakZWN1ZTN2tfMkY1NkdNY0xjeXR0TE5IaDlKVEJ2UTNPZ0N2a3dRMDI2d3hUN2J3bzdJLXV4azBGcEpkUkhENTMyOHFxUzByeTZ5aHBaTlZrM0NJMGxNNkJTVU1TX2tIdy1PYVNlbWhuNW1oLVZyQUY3YVYzRGR0MHRVTW00azIteUNoOU5CQmNNaGREUEhmc3hremNHWVlaSlU5anI2eFVYV2QwOEk4RHhoTDdyTmM?oc=5",
+      "fecha": "2021-11-30T08:00:00.000Z",
+      "fuente": "Universidad Austral de Chile",
       "tipo": "prensa",
       "imagen": ""
     },
     {
-      "titulo": "Ley declara el 24 de abril como el Día del Leonismo Chileno",
+      "titulo": "En Collipulli se reunió el Clubes de Leones distrito T 3",
       "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONzhrNllSYkFSTjk4SE5ERXVDT1ozazZoZkg3RTA5U0xSV0ozdmN1ekdTZVN2bXNWbzBNdU9kUnFjbnQ0U2FyeG9XVWVFYkZwWTB2eERUa1lQOWs0MHRVNkVKc2VVQ3lYa0JPSkZsekdxbTJONGdkM2x4LTFCVjdkVkJNaDJZelhFSlJ5Z3ozSjV3Mm9HbGZPMHdR?oc=5",
-      "fecha": "2022-07-04T17:31:59.000Z",
-      "fuente": "home.doe.cl",
+      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZzZra2tOTXkzLXNhcldRUkhjYzVuUlRtYmZNU25saHJTd0NvdndlQU1RQ0ZiOEdTeVFjd3drVnFGZWlCNmFzTll3REg1QUNTbmwzUjQ2bnZDbHFSalBVcWVsRzZ3SDR0MFpUUGVwLWxoZmNhdElJc3ZhUVlmYW9lZ0Z6eGR5clJEcWNvWVdDSmRUclBVVE44TFR2NU42NWN3QWc?oc=5",
+      "fecha": "2018-03-12T07:00:00.000Z",
+      "fuente": "araucanianoticias.cl",
       "tipo": "prensa",
       "imagen": ""
     }
