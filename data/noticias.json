@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-09T07:17:22.515Z",
-  "total": 24,
+  "generado": "2026-12-10T01:11:00.321Z",
+  "total": 23,
   "fuentes": [
     {
       "nombre": "LION Magazine",
@@ -32,15 +32,6 @@
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/12/Blick-von-der-Strase-aus-1-300x225.jpg"
-    },
-    {
-      "titulo": "Solidaridad sin fronteras: Clubes de Leones de Argentina, Chile y Mercedes se unen para ayudar a la Escuela Nº 104",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RGFZSjVwQWVPaVl2Nm1mR1FDMWQyeTZCZklWVHg4RGN3eXA4MFg3SklucHJ0eldsY25wSnVoY1J1c01wV2dYX21PZ0tVcEpqZDlic1FTcXZHdw?oc=5",
-      "fecha": "2026-11-11T08:00:00.000Z",
-      "fuente": "AGESOR",
-      "tipo": "prensa",
-      "imagen": ""
     },
     {
       "titulo": "“Como centro, no recibimos ni un peso”: Club de Leones de Magallanes reacciona a dichos de Kast durante la Teletón",
@@ -115,17 +106,8 @@
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/10/WhatsApp-Image-2026-04-28-at-10.13.47-AM-169x300.jpeg"
     },
     {
-      "titulo": "GENDARMERÍA DE PORVENIR Y CLUB DE LEONES RATIFICAN COLABORACIÓN PARA 2026",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDZBeEVrRktUalJoY3cxcFg5Qm9LZ3RvZkJVZ1EwUDZzblQ0aGVNOHE5WUxFaGNmRF8wLUdpZzVPXzhoa1FsemZYZnYxOWtRVjFGLVhLSXVtUmNEbUZYend1bmk3RGtUM3FjNDFiV1dZazBMN1F4VDFqTjdtNElQdVMxWkg0NnJneGRFcVloRWI?oc=5",
-      "fecha": "2026-10-12T07:00:00.000Z",
-      "fuente": "Radio Polar",
-      "tipo": "prensa",
-      "imagen": ""
-    },
-    {
       "titulo": "LCIF’s Rapid Response to Ebola",
-      "resumen": "La República Democrática del Congo (RDC) se enfrenta al brote de ébola de más rápido crecimiento jamás registrado. Hasta el 28 de julio, se han confirmado miles de casos, incluidas más de 1.500 muertes. El brote es causado por la ",
+      "resumen": "The Democratic Republic of the Congo (DRC) is facing the fastest-growing Ebola outbreak ever recorded. As of July 28, thousands of cases have been confirmed, including over 1,500 deaths. The outbreak is caused by the rare Bundibug",
       "enlace": "https://lionmagazine.org/articles/lcifs-rapid-response-to-ebola/",
       "fecha": "2026-09-18T14:00:25.000Z",
       "fuente": "LION Magazine",
@@ -178,15 +160,6 @@
       "imagen": ""
     },
     {
-      "titulo": "SE CUMPLEN 109 AÑOS DESDE LA FUNDACION DE LIONS INTERNATIONAL",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFQydERzN3RiVjdTVFFyeTlNdFVndzVHby1najZ0aEVWVVpLTlI3UFhBdjUwd3pacmtwNEczWWJqeWk5TkVUdW4wUFlCSGdycHd5LXEwMzd0NU9oTWRqT2EwbWNManFwWnVqS3BXTzBGaFlXdUNGV2g4ejJRMG5fNDQtQTRSa2w5TXpMeHBCUV9VM2ZtNkw4WEF6dVNIVm8?oc=5",
-      "fecha": "2026-06-07T07:00:00.000Z",
-      "fuente": "Radio Viaducto Collipulli",
-      "tipo": "prensa",
-      "imagen": ""
-    },
-    {
       "titulo": "UFRO fortalece vínculos con organizaciones sociales tras visita protocolar del Club de Leones Temuco Antumalal",
       "resumen": "",
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX1cxbkI1anVfcjBMV0Z1QTZFQVFWY05ybEpxQjFKdjUyNkFkdHRXWUdkN2V2TXFObVVYZ3VEMTZPekdxcXhqWnRSLUdERF8xVmtiMmctZjFKX0YxbWtDRFpCLUtBNGdaMG1haGFPT2xaOUJhUS1zcXRnaHlYY1l6dEJiYTNnXy0wMkZDcXZBVHpfQmpJeTdlaHRVRENNVDNHRF9MOVc4eFV5RHBxak1ibXhmS3JvUnZRZld2b3hUTmRNY0FJejdic3lFNVlrVnNlWFJqbGpNWHBnUmc?oc=5",
@@ -201,6 +174,15 @@
       "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1plbEJTTmFwdHFBWExuVUZqTzgybTZxYTRweURQTHUxakR4N09Md2pPdGFZSktna2l3d3NNbnhieHFNMWZSd25OZjBKanZhSUUxek5xY2liWlMwVFpCc0FTNVBlUVJYb2NyYXpQNmRQOGtmWDl1QnNsLWhpX0JjSTlHTWdnUEdMOWFhVkJsRy13YU04ZzNnV2toQm1CU0ZfVkZCQ2ZkMA?oc=5",
       "fecha": "2026-04-26T07:00:00.000Z",
       "fuente": "Radio Temuco",
+      "tipo": "prensa",
+      "imagen": ""
+    },
+    {
+      "titulo": "75 años del Leonismo en Uruguay: una historia de servicio que trascendió fronteras",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0FjaHJMUDBQRFhLeXlaR01oSmhIa21ueWRCUDhDcE8wU0l0WWFGSjV1bWowTFY4aUVqd0JHTFNNZm1nOHJlZVJQU19vYXI5dGo4eUp4cUdLVVZCMTdFYzRvam1IZHl4U2JINThaNmN4QkNvdERLcExpTkM5MnhVa2d6UmxJWWl2Qm9wejg1NUZyQ01GUl9EcVFMZjh1NktQOVQ0MTRRUUdmVE0?oc=5",
+      "fecha": "2026-04-03T07:00:00.000Z",
+      "fuente": "10minutos.com.uy",
       "tipo": "prensa",
       "imagen": ""
     },
@@ -237,6 +219,15 @@
       "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZzZra2tOTXkzLXNhcldRUkhjYzVuUlRtYmZNU25saHJTd0NvdndlQU1RQ0ZiOEdTeVFjd3drVnFGZWlCNmFzTll3REg1QUNTbmwzUjQ2bnZDbHFSalBVcWVsRzZ3SDR0MFpUUGVwLWxoZmNhdElJc3ZhUVlmYW9lZ0Z6eGR5clJEcWNvWVdDSmRUclBVVE44TFR2NU42NWN3QWc?oc=5",
       "fecha": "2018-03-12T07:00:00.000Z",
       "fuente": "araucanianoticias.cl",
+      "tipo": "prensa",
+      "imagen": ""
+    },
+    {
+      "titulo": "UACh y Club de Leones firman convenio de colaboración – Noticias UACh",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS1Q2WHdwZWxhaHhfYmtlNEtLSjFzSElLZHhiS3UyYm53ZVlKelZoZFkyeUZFMFJaaTFEdGNla3NBak9FcmNLR2w2clJlZ0g3bTVJbjN1dl8zWmpPcXV3RmhTS0MwQU8yNGp1WW1xQ2N5M3M2cm1FRS00SGJPNVVaVUdB?oc=5",
+      "fecha": "2016-12-07T08:00:00.000Z",
+      "fuente": "Universidad Austral de Chile",
       "tipo": "prensa",
       "imagen": ""
     }
