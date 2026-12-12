@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T03:59:02.379Z",
+  "generado": "2026-12-12T03:50:41.972Z",
   "total": 24,
   "fuentes": [
     {
@@ -32,6 +32,15 @@
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/12/Blick-von-der-Strase-aus-1-300x225.jpg"
+    },
+    {
+      "titulo": "Solidaridad sin fronteras: Clubes de Leones de Argentina, Chile y Mercedes se unen para ayudar a la Escuela Nº 104",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RGFZSjVwQWVPaVl2Nm1mR1FDMWQyeTZCZklWVHg4RGN3eXA4MFg3SklucHJ0eldsY25wSnVoY1J1c01wV2dYX21PZ0tVcEpqZDlic1FTcXZHdw?oc=5",
+      "fecha": "2026-11-11T08:00:00.000Z",
+      "fuente": "AGESOR",
+      "tipo": "prensa",
+      "imagen": ""
     },
     {
       "titulo": "“Como centro, no recibimos ni un peso”: Club de Leones de Magallanes reacciona a dichos de Kast durante la Teletón",
@@ -192,15 +201,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX1cxbkI1anVfcjBMV0Z1QTZFQVFWY05ybEpxQjFKdjUyNkFkdHRXWUdkN2V2TXFObVVYZ3VEMTZPekdxcXhqWnRSLUdERF8xVmtiMmctZjFKX0YxbWtDRFpCLUtBNGdaMG1haGFPT2xaOUJhUS1zcXRnaHlYY1l6dEJiYTNnXy0wMkZDcXZBVHpfQmpJeTdlaHRVRENNVDNHRF9MOVc4eFV5RHBxak1ibXhmS3JvUnZRZld2b3hUTmRNY0FJejdic3lFNVlrVnNlWFJqbGpNWHBnUmc?oc=5",
       "fecha": "2026-05-04T07:00:00.000Z",
       "fuente": "Universidad de La Frontera",
-      "tipo": "prensa",
-      "imagen": ""
-    },
-    {
-      "titulo": "Conoce la labor de los Clubes de Leones y lo que trae la próxima convención nacional",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTJ6OVN3YXlOTWtWc2JmZTFMbEcxbEZSRXdBejAySTBkRUFPLTQwNkxzeDBlNTFSUWRndFE1cVVvNXpvZWJ6UzdqYVc5M2ljaTVoOWlneDBGSnBiM3g1X05KY1NCbkJhbDNwLVNzTFVBbS1CT3FKckk1Tl9pLXZGYXZvVXVsbEs1Mm5Ram5FY2FzSlVLWjZrS1czWHNPT1FfbGE2NGtFV2ZSdndoSFB6cDFaUWtLSUJHWHJBV254bkxDSzhnTWpxYnRGLVROdmU1MnVRNFg5QQ?oc=5",
-      "fecha": "2025-05-09T07:00:00.000Z",
-      "fuente": "Canal 9 Bío Bío Televisión",
       "tipo": "prensa",
       "imagen": ""
     },
