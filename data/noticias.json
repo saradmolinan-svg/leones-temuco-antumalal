@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-19T01:46:09.747Z",
-  "total": 22,
+  "generado": "2026-12-19T15:38:12.354Z",
+  "total": 23,
   "fuentes": [
     {
       "nombre": "LION Magazine",
@@ -183,6 +183,15 @@
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX1cxbkI1anVfcjBMV0Z1QTZFQVFWY05ybEpxQjFKdjUyNkFkdHRXWUdkN2V2TXFObVVYZ3VEMTZPekdxcXhqWnRSLUdERF8xVmtiMmctZjFKX0YxbWtDRFpCLUtBNGdaMG1haGFPT2xaOUJhUS1zcXRnaHlYY1l6dEJiYTNnXy0wMkZDcXZBVHpfQmpJeTdlaHRVRENNVDNHRF9MOVc4eFV5RHBxak1ibXhmS3JvUnZRZld2b3hUTmRNY0FJejdic3lFNVlrVnNlWFJqbGpNWHBnUmc?oc=5",
       "fecha": "2026-05-04T07:00:00.000Z",
       "fuente": "Universidad de La Frontera",
+      "tipo": "prensa",
+      "imagen": ""
+    },
+    {
+      "titulo": "75 años del Leonismo en Uruguay: una historia de servicio que trascendió fronteras",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQenh4TmRIVnZJdHZuTHVETUI2VC0xdFhDTTZEU2xnbDBOUWdxQUg4bC1WUU4zTVBQV2lTd05oNS1TWk5XWFBJZVVGMGtzSGlTZDdvcmlDS0xWX1ZOLUFNbTh5SlE3aGptYnFqMXJabEF5UTdSMGlWMUg0b1ZSaUpkOFJuYzdiY3NvTFRRQjZoUnQxeW5wdi1FbFFLSHF1eXg3SG1vckJMVFdWdC1ZUk03SWNR?oc=5",
+      "fecha": "2026-04-03T07:00:00.000Z",
+      "fuente": "Radio Libertadores",
       "tipo": "prensa",
       "imagen": ""
     },
