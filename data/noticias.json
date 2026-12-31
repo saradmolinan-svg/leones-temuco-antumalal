@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-30T18:10:21.358Z",
-  "total": 22,
+  "generado": "2026-12-31T03:13:37.485Z",
+  "total": 23,
   "fuentes": [
     {
       "nombre": "LION Magazine",
@@ -53,7 +53,7 @@
     },
     {
       "titulo": "Learning to Live with Diabetes",
-      "resumen": "Life with type 1 diabetes (T1D) can be very difficult for children. The level of responsibility required for managing the disease, including constant blood sugar monitoring, can be extremely overwhelming for people so young. The D",
+      "resumen": "La vida con diabetes tipo 1 (DT1) puede ser muy difícil para los niños. El nivel de responsabilidad requerido para controlar la enfermedad, incluido el control constante del azúcar en sangre, puede resultar extremadamente abrumado",
       "enlace": "https://lionmagazine.org/articles/learning-to-live-with-diabetes/",
       "fecha": "2026-11-06T14:00:38.000Z",
       "fuente": "LION Magazine",
@@ -80,7 +80,7 @@
     },
     {
       "titulo": "Expanding Vision Care Across India with US$1.8 Million in LCIF Grant Funding",
-      "resumen": "La vista de una persona afecta a casi todos los aspectos de su vida. Sin embargo, para muchas personas en toda la India, la atención oftalmológica de calidad sigue siendo de difícil acceso, especialmente en comunidades fuera de la",
+      "resumen": "A person’s sight affects almost every aspect of their life. Yet for many people across India, quality eye care remains difficult to access, especially in communities outside major cities. For instance, even though cataracts are tr",
       "enlace": "https://lionmagazine.org/articles/expanding-vision-care-across-india-with-us1-8-million-in-lcif-grant-funding/",
       "fecha": "2026-10-16T13:00:48.000Z",
       "fuente": "LION Magazine",
@@ -201,6 +201,15 @@
       "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTJ6OVN3YXlOTWtWc2JmZTFMbEcxbEZSRXdBejAySTBkRUFPLTQwNkxzeDBlNTFSUWRndFE1cVVvNXpvZWJ6UzdqYVc5M2ljaTVoOWlneDBGSnBiM3g1X05KY1NCbkJhbDNwLVNzTFVBbS1CT3FKckk1Tl9pLXZGYXZvVXVsbEs1Mm5Ram5FY2FzSlVLWjZrS1czWHNPT1FfbGE2NGtFV2ZSdndoSFB6cDFaUWtLSUJHWHJBV254bkxDSzhnTWpxYnRGLVROdmU1MnVRNFg5QQ?oc=5",
       "fecha": "2025-05-09T07:00:00.000Z",
       "fuente": "Canal 9 Bío Bío Televisión",
+      "tipo": "prensa",
+      "imagen": ""
+    },
+    {
+      "titulo": "DÍA DEL LEONISMO CHILENO",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rT3FRUnN0UkhmZWNzbEVQX0VOZ1pLbmFUeXVHa2ZxaEM1UWlpMEZGQWJfVFNmRU11SUk5akx0NS1nYU9OY0tKcGI0dFhJbmt4MURKYklCSFFsbGMtd0hfT1FycElzR0tjV0E4UHJn?oc=5",
+      "fecha": "2025-04-24T07:00:00.000Z",
+      "fuente": "Radio Viaducto Collipulli",
       "tipo": "prensa",
       "imagen": ""
     },
